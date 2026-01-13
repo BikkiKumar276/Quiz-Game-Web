@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body {
+    background: #F4F6FB;
+}
+
+#gameContainer {
+    height: auto;
+    width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    text-align: left;
+}
+
+#gameContainer h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2C2F4A;
+    border-bottom: 2px solid #ddd;
+}
+
+#gameContainer h2 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #3A3F5C;
+}
+
+.ansBtn {
+    font: 1.4rem sans-serif;
+    font-weight: 500;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background-color: #E9ECF8;
+    color: #2C2F4A;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.3s all;
+}
+.ansBtn:hover:not([disabled]) {
+    background-color: #D6DCF5;
+    transform: scale(1.01);
+}
+.ansBtn:disabled{
+    cursor: no-drop;
+}
+
+#nextBtn {
+    width: 130px;
+    font: 1.4rem sans-serif;
+    padding: 10px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: #2C2F4A;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+}
+
+#nextBtn:hover {
+    background-color: #45a049;
+    transform: scale(1.03);
+}
+.correct {
+    background-color: #C8E6C9;
+}
+.wrong {
+    background-color: #F8D7DA;
+}
+#winImg {
+    background-image: url(sport21.jpg);
+    height: 300px;
+    width: 300px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+}
+#scoreImg {
+    background-image: url(young-handsome-man-with-beard-wearing-casual-sweater-glasses-blue-background-celebrating-surprised-amazed-success-with-arms-raised-eyes-closed-winner-concept.jpg);
+    height: 300px;
+    width: 300px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+}
